@@ -1,0 +1,8 @@
+/build/
+/profile.json
+*.wlf
+*.log
+*.sof
+*.qws
+transcript
+modelsim.ini
