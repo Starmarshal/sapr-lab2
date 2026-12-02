@@ -37,7 +37,7 @@ module apb_tb;
             expected[1] = `PROFILE_DATE;
             expected[2] = `PROFILE_SURNAME;
             expected[3] = `PROFILE_GIVEN_NAME;
-            $display("APB profile: group number %0d, demo=%0d", expected[0], `PROFILE_DEMO);
+            $display("APB profile: group number %0d", expected[0]);
             for (int index = 0; index < 4; index++) begin
                 master.transfer(0, 4 * index, 0, 0, 0);
                 master.transfer(1, 4 * index, expected[index], 0, 0);

@@ -7,6 +7,7 @@ foreach mode {1 0} {
     log /apb_tb/*
     run 2 us
     if {[examine -radix unsigned /apb_tb/passed] != 1} {quit -code 1}
+    puts "PASS: lab2 DEMO_MODE=$mode"
     quit -sim
 }
 quit -code 0
