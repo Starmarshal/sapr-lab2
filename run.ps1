@@ -39,6 +39,9 @@ try {
             throw "Режим $mode не дошёл до конца теста. См. build/sim.log."
         }
     }
+    if (!(Select-String -LiteralPath 'sim.log' -SimpleMatch 'PASS: lab2 patterns')) {
+        throw 'Проверка всех разрядов не дошла до конца. См. build/sim.log.'
+    }
 } finally {
     Pop-Location
 }
